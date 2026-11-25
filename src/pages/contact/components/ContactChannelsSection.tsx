@@ -112,9 +112,9 @@ const locations: LocationItem[] = [
   },
   {
     number: "02",
-    state: "VIC STATE HUB",
-    shortHub: "VIC",
-    address: "114 Bararossa drive Caversham WA 6055",
+    state: "WA STATE HUB",
+    shortHub: "WA",
+    address: "113 Barbarossa drive Caversham wa 6055",
     phone: "0430 015 017",
     hours: "Mon – Sat: 7:00 AM – 6:00 PM (AWST)",
     theme: "blue",
