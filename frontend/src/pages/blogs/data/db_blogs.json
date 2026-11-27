@@ -1,0 +1,311 @@
+[
+  {
+    "_id": "6b07d69896f6c9af19310d43",
+    "title": "Tesla Powerwall 3 vs Sungrow SBR: Which Battery Suits Australian Climates?",
+    "slug": "tesla-powerwall-vs-sungrow-battery",
+    "summary": "Comparing high-temperature thermal resilience under 45°C summer heatwaves, continuous kW backup output, black-start capabilities, and real-world payback periods.",
+    "category": {
+      "_id": "6b07d69896f6c9af19310d3b",
+      "name": "Solar Battery",
+      "slug": "solar-battery",
+      "description": "Solar battery storage systems, blackout protection, off-grid storage, and government battery rebates.",
+      "displayOrder": 3,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-11-26T06:50:00.492Z",
+      "updatedAt": "2026-11-26T06:50:00.492Z"
+    },
+    "categoryName": "Solar Battery",
+    "authorName": "Liam Henderson",
+    "authorRole": "Senior Clean Energy Engineer",
+    "readingTimeMinutes": 5,
+    "featuredImage": {
+      "url": "https://res.cloudinary.com/dzn5cv3ax/image/upload/v1795677577/sky-electrical-solar/blogs/battery-storage-garage.webp",
+      "altText": "Tesla Powerwall 3 vs Sungrow SBR: Which Battery Suits Australian Climates?",
+      "public_id": "sky-electrical-solar/blogs/battery-storage-garage"
+    },
+    "keyTakeaways": [
+      "Powerwall 3 includes an integrated 6-string inverter with 11.5kW continuous backup power.",
+      "Sungrow SBR modular architecture allows scalable capacity increments from 9.6kWh to 25.6kWh.",
+      "Both units feature IP65/IP67 weatherproofing suitable for outdoor garage wall mounting."
+    ],
+    "tags": [
+      "Solar Battery",
+      "Tesla Powerwall",
+      "Sungrow SBR"
+    ],
+    "content": {
+      "renderedHtml": "<p>Pairing rooftop solar with lithium battery storage has moved from an early-adopter luxury to a mainstream financial necessity. The two leading residential storage contenders across WA, NSW, and QLD are the Tesla Powerwall 3 and the Sungrow SBR modular battery.</p>\n<h2>Thermal Management & Operating Temp</h2>\n<p>Both batteries feature liquid cooling or advanced heat-sink dissipation to ensure stable cycle longevity even when ambient outdoor temperatures exceed 40°C during Australian heatwaves.</p>",
+      "plainText": "Pairing rooftop solar with lithium battery storage has moved from an early-adopter luxury..."
+    },
+    "seo": {
+      "seoTitle": "",
+      "metaDescription": "",
+      "keywords": []
+    },
+    "status": "PUBLISHED",
+    "viewCount": 1,
+    "publishedAt": "2026-11-26T06:50:00.567Z",
+    "__v": 0,
+    "createdAt": "2026-11-26T06:50:00.568Z",
+    "updatedAt": "2026-11-26T07:19:37.033Z"
+  },
+  {
+    "_id": "6b07d69896f6c9af19310d44",
+    "title": "2026 Australian Solar & Battery Rebates: State-by-State Guide (WA, NSW & QLD)",
+    "slug": "australian-solar-battery-rebates-2026",
+    "summary": "Federal STC discount phase-downs, WA Peak Demand incentives, NSW Peak Demand Reduction Scheme (PDRS), and QLD battery grants: how Australian homeowners can maximize upfront discounts.",
+    "category": {
+      "_id": "6b07d69896f6c9af19310d39",
+      "name": "Solar Installation",
+      "slug": "solar-installation",
+      "description": "Expert guides, residential and commercial rooftop solar panel installation insights, and Clean Energy Council guidelines.",
+      "displayOrder": 1,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-11-26T06:50:00.490Z",
+      "updatedAt": "2026-11-26T06:50:00.490Z"
+    },
+    "categoryName": "Solar Installation",
+    "authorName": "Cameron Hughes",
+    "authorRole": "CEC Accredited Master Electrician",
+    "readingTimeMinutes": 6,
+    "featuredImage": {
+      "url": "https://res.cloudinary.com/dzn5cv3ax/image/upload/v1795677579/sky-electrical-solar/blogs/banner-13kw-battery.webp",
+      "altText": "2026 Australian Solar & Battery Rebates: State-by-State Guide (WA, NSW & QLD)",
+      "public_id": "sky-electrical-solar/blogs/banner-13kw-battery"
+    },
+    "keyTakeaways": [
+      "Federal STCs reduce initial 10kW residential arrays by up to $3,400.",
+      "NSW PDRS provides peak demand equipment credits between $1,600 and $2,400.",
+      "WA DEBS and Synergy Midday Saver tariffs optimize home battery discharge value.",
+      "All Sky Electrical & Solar proposals include upfront point-of-sale deduction."
+    ],
+    "tags": [
+      "STC Rebates",
+      "PDRS NSW",
+      "WA Solar",
+      "Battery Subsidies"
+    ],
+    "content": {
+      "renderedHtml": "<p>Navigating Australia's clean energy incentives can save homeowners between $2,200 and $6,000 on high-efficiency solar and battery installations. However, government programs change annually. Here is what is active and fully claimable across Western Australia, New South Wales, and Queensland in 2026.</p>\n<h2>1. Federal Small-Scale Renewable Energy Scheme (STCs)</h2>\n<p>The Federal Government STC program continues to act as an upfront point-of-sale discount deducted directly from your quote. Because the scheme phases down each year until its 2030 conclusion, locking in your system earlier in the calendar year secures higher certificate multipliers.</p>\n<p>For a typical 10kW residential array in Perth or Brisbane, STCs reduce total installation costs by approximately $2,800 to $3,400 depending on live certificate market pricing.</p>\n<h2>2. New South Wales Peak Demand Reduction Scheme (PDRS)</h2>\n<p>NSW homeowners can now access substantial peak demand incentives when installing approved battery storage systems. Under the PDRS, batteries between 2kWh and 28kWh that connect to a Virtual Power Plant (VPP) qualify for up to $1,600 to $2,400 in equipment credits.</p>\n<h2>3. Western Australia Synergy & Western Power Smart Tariffs</h2>\n<p>While WA does not offer a standalone state battery grant, Synergy's Midday Saver tariffs and Distributed Energy Buyback Scheme (DEBS) reward households with storage. Storing free midday solar power and discharging it during peak 3:00 PM – 9:00 PM evening hours yields over 40c/kWh in avoided utility charges.</p>",
+      "plainText": "Navigating Australia clean energy incentives can save homeowners between $2,200 and $6,000..."
+    },
+    "seo": {
+      "seoTitle": "",
+      "metaDescription": "",
+      "keywords": []
+    },
+    "status": "PUBLISHED",
+    "viewCount": 0,
+    "publishedAt": "2026-11-26T06:50:00.567Z",
+    "__v": 0,
+    "createdAt": "2026-11-26T06:50:00.568Z",
+    "updatedAt": "2026-11-26T07:19:39.302Z"
+  },
+  {
+    "_id": "6b07d69896f6c9af19310d41",
+    "title": "Smart Inverter Rules: Western Power & Ausgrid Dynamic Export Limits",
+    "slug": "smart-inverter-rules-western-power-ausgrid",
+    "summary": "Understanding CSIP-Aus compliance, Emergency Solar Disconnect protocols, and how modern smart inverters enable up to 10kW single-phase export approvals.",
+    "category": {
+      "_id": "6b07d69896f6c9af19310d3e",
+      "name": "Switchboard Upgrades",
+      "slug": "switchboard-upgrades",
+      "description": "Modern circuit breaker replacements, RCD safety switch installations, ceramic fuse upgrades, and mains capacity improvements.",
+      "displayOrder": 6,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-11-26T06:50:00.492Z",
+      "updatedAt": "2026-11-26T06:50:00.492Z"
+    },
+    "categoryName": "Switchboard Upgrades",
+    "authorName": "Cameron Hughes",
+    "authorRole": "CEC Accredited Master Electrician",
+    "readingTimeMinutes": 5,
+    "featuredImage": {
+      "url": "https://res.cloudinary.com/dzn5cv3ax/image/upload/v1795677571/sky-electrical-solar/blogs/electrician-wiring-switchboard.webp",
+      "altText": "Smart Inverter Rules: Western Power & Ausgrid Dynamic Export Limits",
+      "public_id": "sky-electrical-solar/blogs/electrician-wiring-switchboard"
+    },
+    "keyTakeaways": [
+      "CSIP-Aus compliant inverters allow variable export limits rather than harsh 1.5kW caps.",
+      "Emergency solar management capabilities prevent grid instability during peak solar events.",
+      "Sky Electrical & Solar handles full utility application and compliance signoff."
+    ],
+    "tags": [
+      "Switchboard Upgrades",
+      "Compliance",
+      "Grid Rules"
+    ],
+    "content": {
+      "renderedHtml": "<p>Network operators including Western Power (WA), Ausgrid and Endeavour Energy (NSW), and Energex (QLD) have introduced new dynamic export connection standards. Here is how modern smart inverters ensure you can export maximum clean power safely.</p>\n<h2>How CSIP-Aus Smart Inverters Operate</h2>\n<p>Instead of imposing static 1.5kW or 5kW export caps on congested feeders, dynamic connection software communicates with distribution networks to dynamically throttle exports only during rare over-generation hours.</p>",
+      "plainText": "Network operators including Western Power have introduced new dynamic export connection standards..."
+    },
+    "seo": {
+      "seoTitle": "",
+      "metaDescription": "",
+      "keywords": []
+    },
+    "status": "PUBLISHED",
+    "viewCount": 0,
+    "publishedAt": "2026-11-26T06:50:00.566Z",
+    "__v": 0,
+    "createdAt": "2026-11-26T06:50:00.568Z",
+    "updatedAt": "2026-11-26T07:19:31.183Z"
+  },
+  {
+    "_id": "6b07d69896f6c9af19310d42",
+    "title": "Is 6.6kW Still Enough in 2026? Why 10kW–13.2kW Solar Is The New Normal",
+    "slug": "why-10kw-to-13kw-solar-is-the-new-standard",
+    "summary": "As households add induction cooktops, heat pumps, and electric vehicles, oversizing your inverter array ensures winter self-sufficiency and superior battery charging.",
+    "category": {
+      "_id": "6b07d69896f6c9af19310d39",
+      "name": "Solar Installation",
+      "slug": "solar-installation",
+      "description": "Expert guides, residential and commercial rooftop solar panel installation insights, and Clean Energy Council guidelines.",
+      "displayOrder": 1,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-11-26T06:50:00.490Z",
+      "updatedAt": "2026-11-26T06:50:00.490Z"
+    },
+    "categoryName": "Solar Installation",
+    "authorName": "Cameron Hughes",
+    "authorRole": "CEC Accredited Master Electrician",
+    "readingTimeMinutes": 5,
+    "featuredImage": {
+      "url": "https://res.cloudinary.com/dzn5cv3ax/image/upload/v1795677575/sky-electrical-solar/blogs/residential-aerial-array.webp",
+      "altText": "Is 6.6kW Still Enough in 2026? Why 10kW–13.2kW Solar Is The New Normal",
+      "public_id": "sky-electrical-solar/blogs/residential-aerial-array"
+    },
+    "keyTakeaways": [
+      "Modern home electrification increases annual household kWh demand by 40% to 70%.",
+      "A 10kW–13.2kW array produces sufficient surplus even on overcast winter days.",
+      "Federal STC rebates scale with system size, offsetting a significant portion of extra panel costs."
+    ],
+    "tags": [
+      "Solar Installation",
+      "Clean Energy",
+      "System Sizing"
+    ],
+    "content": {
+      "renderedHtml": "<p>For years, the 6.6kW panel array paired with a 5kW inverter was the default solar recommendation for Australian homes. But with widespread home electrification, 10kW to 13.2kW arrays have become the gold standard.</p>\n<h2>Oversizing for Low-Light Winter Generation</h2>\n<p>A 6.6kW system produces generous surplus during December and January, but generation drops by more than 50% in June and July. By stepping up to a 10kW or 13.2kW array, homeowners maintain complete energy autonomy year-round.</p>",
+      "plainText": "For years, the 6.6kW panel array paired with a 5kW inverter was the default..."
+    },
+    "seo": {
+      "seoTitle": "",
+      "metaDescription": "",
+      "keywords": []
+    },
+    "status": "PUBLISHED",
+    "viewCount": 0,
+    "publishedAt": "2026-11-26T06:50:00.566Z",
+    "__v": 0,
+    "createdAt": "2026-11-26T06:50:00.568Z",
+    "updatedAt": "2026-11-26T07:19:35.853Z"
+  },
+  {
+    "_id": "6b07d69896f6c9af19310d40",
+    "title": "Commercial Rooftop Solar for Australian Warehouses & Strata Facilities",
+    "slug": "commercial-rooftop-solar-warehouses",
+    "summary": "How 30kW to 100kW commercial PV systems reduce kVA demand charges, generate instant tax write-offs, and safeguard businesses from rising energy tariffs.",
+    "category": {
+      "_id": "6b07d69896f6c9af19310d39",
+      "name": "Solar Installation",
+      "slug": "solar-installation",
+      "description": "Expert guides, residential and commercial rooftop solar panel installation insights, and Clean Energy Council guidelines.",
+      "displayOrder": 1,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-11-26T06:50:00.490Z",
+      "updatedAt": "2026-11-26T06:50:00.490Z"
+    },
+    "categoryName": "Solar Installation",
+    "authorName": "Cameron Hughes",
+    "authorRole": "CEC Accredited Master Electrician",
+    "readingTimeMinutes": 5,
+    "featuredImage": {
+      "url": "https://res.cloudinary.com/dzn5cv3ax/image/upload/v1795677567/sky-electrical-solar/blogs/banner-commercial-solar.webp",
+      "altText": "Commercial Rooftop Solar for Australian Warehouses & Strata Facilities",
+      "public_id": "sky-electrical-solar/blogs/banner-commercial-solar"
+    },
+    "keyTakeaways": [
+      "Demand charges represent up to 40% of commercial manufacturing and cold storage electricity bills.",
+      "Instant asset write-off provisions allow substantial upfront depreciation benefits.",
+      "Zero-export and dynamic inverter limiting protect electrical network compliance."
+    ],
+    "tags": [
+      "Solar Installation",
+      "Commercial Solar",
+      "Clean Energy Council"
+    ],
+    "content": {
+      "renderedHtml": "<p>Commercial and industrial facilities consume the majority of their power during peak daytime hours—exactly when rooftop solar generation peaks. Deploying a commercial 30kW–100kW array transforms unused roof real estate into a high-return asset.</p>\n<h2>Slashing Peak kVA Demand Charges</h2>\n<p>Network distribution companies levy steep demand charges based on the single highest 15-minute or 30-minute power spike in a billing month. By shaving daytime peak loads, commercial solar arrays permanently drop capacity tariffs.</p>",
+      "plainText": "Commercial and industrial facilities consume the majority of their power..."
+    },
+    "seo": {
+      "seoTitle": "",
+      "metaDescription": "",
+      "keywords": []
+    },
+    "status": "PUBLISHED",
+    "viewCount": 0,
+    "publishedAt": "2026-11-26T06:50:00.565Z",
+    "__v": 0,
+    "createdAt": "2026-11-26T06:50:00.568Z",
+    "updatedAt": "2026-11-26T07:19:27.594Z"
+  },
+  {
+    "_id": "6b07d69896f6c9af19310d3f",
+    "title": "EV Charging with Solar: Harnessing 100% Free Surplus Rooftop Energy",
+    "slug": "ev-charging-solar-surplus",
+    "summary": "How solar-aware Level 2 EV chargers like Zappi and Tesla Wall Connector divert midday solar generation straight into your vehicle battery instead of the grid.",
+    "category": {
+      "_id": "6b07d69896f6c9af19310d3a",
+      "name": "Electric Car Chargers",
+      "slug": "electric-car-chargers",
+      "description": "Home EV charger installations, Level 2 fast chargers, smart charging solutions, and Tesla Wall Connector guides.",
+      "displayOrder": 2,
+      "isActive": true,
+      "__v": 0,
+      "createdAt": "2026-11-26T06:50:00.492Z",
+      "updatedAt": "2026-11-26T06:50:00.492Z"
+    },
+    "categoryName": "Electric Car Chargers",
+    "authorName": "Cameron Hughes",
+    "authorRole": "CEC Accredited Master Electrician",
+    "readingTimeMinutes": 4,
+    "featuredImage": {
+      "url": "https://res.cloudinary.com/dzn5cv3ax/image/upload/v1795677547/sky-electrical-solar/blogs/poster-ev.webp",
+      "altText": "EV Charging with Solar: Harnessing 100% Free Surplus Rooftop Energy",
+      "public_id": "sky-electrical-solar/blogs/poster-ev"
+    },
+    "keyTakeaways": [
+      "Diverting solar surplus into an EV saves over $2.00/L compared to fuel and grid rates.",
+      "Smart CT clamps continuously measure export power and ramp charging speeds dynamically.",
+      "Master electricians handle required Level 2 32A circuit cabling and switchboard upgrades."
+    ],
+    "tags": [
+      "Electric Car Chargers",
+      "Solar",
+      "Energy Efficiency",
+      "EV Tech"
+    ],
+    "content": {
+      "renderedHtml": "<p>Exporting excess solar energy to the grid often earns low feed-in tariffs (typically 3c to 7c/kWh). However, diverting that same energy into your electric vehicle displaces expensive grid electricity (30c to 45c/kWh) or petrol ($2.00+/litre), saving thousands annually.</p>\n<h2>Smart CT Clamps & Solar Matching</h2>\n<p>Smart EV chargers use external current transformer (CT) clamps on your main switchboard to detect precisely when solar exports begin. The charger automatically ramps charging speed up or down to match your real-time solar surplus.</p>\n<p>Our A-Grade master electricians supply and install leading smart EV chargers across Perth, Sydney, and Brisbane with full switchboard safety upgrades.</p>",
+      "plainText": "Exporting excess solar energy to the grid often earns low feed-in tariffs..."
+    },
+    "seo": {
+      "seoTitle": "",
+      "metaDescription": "",
+      "keywords": []
+    },
+    "status": "PUBLISHED",
+    "viewCount": 0,
+    "publishedAt": "2026-11-26T06:50:00.564Z",
+    "__v": 0,
+    "createdAt": "2026-11-26T06:50:00.568Z",
+    "updatedAt": "2026-11-26T07:19:25.534Z"
+  }
+]

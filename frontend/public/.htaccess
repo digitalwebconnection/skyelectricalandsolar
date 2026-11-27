@@ -1,0 +1,81 @@
+# ==============================================================================
+# Sky Electrical & Solar — Hostinger (Apache / LiteSpeed) .htaccess
+# ==============================================================================
+
+# 9. Disable directory listing
+Options -Indexes
+
+# 3. Block access (403) to dotfiles, source maps, package/lock files, and docs/logs
+<FilesMatch "(^\.|package\.json$|package-lock\.json$|yarn\.lock$|pnpm-lock\.yaml$|\.(map|md|log)$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Block hidden directories such as /.git/
+  RewriteRule (^|/)\. - [F,L]
+
+  # 1. Force HTTPS + www -> non-www in a single 301 hop (Hostinger proxy-safe)
+  RewriteCond %{HTTPS} !=on [NC]
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://skyelectricalandsolar.com%{REQUEST_URI} [R=301,L]
+
+  RewriteCond %{HTTP_HOST} ^www\.skyelectricalandsolar\.com$ [NC]
+  RewriteRule ^ https://skyelectricalandsolar.com%{REQUEST_URI} [R=301,L]
+
+  # 2. 301 Redirects for old WordPress / Elementor URLs
+  RewriteRule ^specials(/.*)?$ /projects [R=301,L]
+  RewriteRule ^about/?$ /about-us [R=301,L]
+  RewriteRule ^contact/?$ /contact-us [R=301,L]
+  RewriteRule ^service/?$ /services [R=301,L]
+  RewriteRule ^service/(.+)$ /services/$1 [R=301,L]
+  RewriteRule ^blog/?$ /blogs [R=301,L]
+  RewriteRule ^blog/(.+)$ /blogs/$1 [R=301,L]
+  RewriteRule ^privacy/?$ /privacy-policy [R=301,L]
+  RewriteRule ^terms/?$ /terms-conditions [R=301,L]
+  # Placeholder for future Search Console redirects:
+  # RewriteRule ^old-page/?$ /new-page [R=301,L]
+
+  # 4 & 5. SPA Fallback (serve /index.html for non-file/non-dir routes; React renders 404)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  RewriteRule ^ /index.html [L]
+</IfModule>
+
+# 6. Compression (Brotli + Gzip)
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml font/woff font/woff2
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml font/woff font/woff2
+</IfModule>
+
+# 7. Caching Rules
+<IfModule mod_headers.c>
+  # No-cache for index.html and sitemap.xml
+  <FilesMatch "^(index\.html|sitemap\.xml)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+
+  # 1-year immutable cache for hashed assets, images, and fonts
+  <FilesMatch "\.(js|css|webp|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf|eot)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # 8. Security Headers
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+</IfModule>
