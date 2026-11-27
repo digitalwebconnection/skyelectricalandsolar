@@ -81,7 +81,10 @@ export function ReviewModal({ project, onClose }: ReviewModalProps) {
               </div>
             </div>
 
-            <div className="flex items-center gap-1" aria-label={`${project.review.rating} out of 5 stars`}>
+            <div
+              className="flex items-center gap-1"
+              aria-label={`${project.review.rating} out of 5 stars`}
+            >
               {Array.from({ length: 5 }).map((_, idx) => (
                 <Star
                   key={idx}
